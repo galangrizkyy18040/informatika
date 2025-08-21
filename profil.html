@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+.tl-meta{margin:2px 0 6px; color:var(--muted); font-size:13px}
+
+
+.tags{display:flex; gap:8px; flex-wrap:wrap}
+.tag{padding:6px 10px; border-radius:999px; border:1px solid var(--border); color:var(--muted); font-weight:700; font-size:12px}
+
+
+.list-clean{list-style:none; padding:0; margin:0; display:grid; gap:10px}
+.list-item{display:flex; gap:12px; align-items:flex-start}
+.dot{width:10px; height:10px; border-radius:50%; background:var(--accent); margin-top:8px}
+
+
+footer{margin:40px 0 24px; color:var(--muted); text-align:center}
+.muted{color:var(--muted)}
+
+
+.srch{width:100%; padding:10px 14px; background:var(--bg); border:1px solid var(--border); border-radius:12px; color:var(--text)}
+
+
+.grid-cards{display:grid; gap:12px; grid-template-columns:1fr}
+@media(min-width:700px){ .grid-cards{grid-template-columns: repeat(2, 1fr);} }
+@media(min-width:1100px){ .grid-cards{grid-template-columns: repeat(3, 1fr);} }
+
+
+.kbd{font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace; font-size:12px; padding:2px 6px; border:1px solid var(--border); border-radius:6px; background:var(--card); color:var(--muted)}
+</style>
+</head>
+<body>
+<header>
+<nav class="container">
+<div class="brand"><span class="dot"></span> <span>Biografi</span></div>
+<div class="links">
+<a href="#tentang">Tentang</a>
+<a href="#riwayat">Riwayat</a>
+<a href="#karya">Karya</a>
+<a href="#keahlian">Keahlian</a>
+<a href="#kontak">Kontak</a>
+<button id="themeToggle" class="btn" type="button" aria-label="Ganti tema">🌓 <span class="hide-sm">Tema</span></button>
+</div>
+</nav>
+</header>
+
+
+<main class="container grid grid-2" id="content">
+<!-- Kolom profil -->
+<aside class="card hero">
+<img class="avatar" src="https://images.unsplash.com/photo-1502685104226-ee32379fefbe?q=80&w=512&auto=format&fit=crop" alt="Foto Profil" />
+<div>
+<p class="pill">Terbuka untuk kolaborasi</p>
+<h1 class="title">Nama Lengkap Anda</h1>
+<p class="subtitle">Profesi / Jabatan • Kota, Negara</p>
+</div>
+<div class="tags">
+<span class="tag">Biologi</span>
+<span class="tag">Pendidikan</span>
+<span class="tag">Penelitian</span>
+</div>
+<a class="btn" href="#kontak">✉️ Hubungi Saya</a>
+<small class="muted">Tip: tekan <span class="kbd">/</span> untuk mencari.</small>
+</aside>
+
+
+<!-- Kolom konten utama -->
+<section class="grid" style="gap:20px">
+<section id="tentang" class="card">
+<div class="section-head">
+<h2>Tentang</h2>
+</div>
+<p>
